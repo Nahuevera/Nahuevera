@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nahuevera/Nahuevera/main/assets/banner-nv.jpg.png" alt="Nahuel Vera - Desarrollador de Software" width="100%" />
+</p>
+
 # ¡Hola! Soy Nahuel Vera 👋
 
 ### Desarrollador de Software | Aplicaciones Web y Sistemas
