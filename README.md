@@ -92,6 +92,6 @@ Me interesa comprender el problema antes de desarrollar una solución. Participo
 
 ## 📫 Contacto
 
-- **LinkedIn:** [linkedin.com/in/nahuel-vera-589ba6113](https://www.linkedin.com/in/nahuel-vera-589ba6113/)
+- **LinkedIn:** [linkedin.com/in/nahuel-vera-589ba6113](https://www.linkedin.com/in/nahuel-vera)
 - **GitHub:** [github.com/Nahuevera](https://github.com/Nahuevera)
 
